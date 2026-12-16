@@ -1,4 +1,10 @@
+
 User-agent: *
 Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+Disallow: /admin
 
 Sitemap: https://cozy-cartrise.up.railway.app/sitemap.xml
