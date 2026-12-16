@@ -1,4 +1,4 @@
-User-agent: Googelbot
-Disallow: /admin
+User-agent: *
+Allow: /
 
-Sitemap: https://www.cartrise.example/sitemap.xml
+Sitemap: https://cozy-cartrise.up.railway.app/sitemap.xml
