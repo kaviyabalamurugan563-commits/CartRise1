@@ -1,33 +1,25 @@
 
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
   <url>
     <loc>https://cozy-cartrise.up.railway.app/</loc>
   </url>
-
   <url>
     <loc>https://cozy-cartrise.up.railway.app/about.html</loc>
   </url>
-
   <url>
     <loc>https://cozy-cartrise.up.railway.app/features.html</loc>
   </url>
-
   <url>
     <loc>https://cozy-cartrise.up.railway.app/pricing.html</loc>
   </url>
-
   <url>
     <loc>https://cozy-cartrise.up.railway.app/blog.html</loc>
   </url>
-
   <url>
     <loc>https://cozy-cartrise.up.railway.app/integrations.html</loc>
   </url>
-
   <url>
     <loc>https://cozy-cartrise.up.railway.app/contact.html</loc>
   </url>
-
 </urlset>
